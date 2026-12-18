@@ -1,13 +1,13 @@
 {
   "valid_date": "2026-12-18",
-  "window_end_utc": "2026-12-18T06:00:00Z",
+  "window_end_utc": "2026-12-18T12:00:00Z",
   "analyses_used": [
+    "2026-12-18T12:00:00Z",
     "2026-12-18T06:00:00Z",
     "2026-12-18T00:00:00Z",
-    "2026-12-17T18:00:00Z",
-    "2026-12-17T12:00:00Z"
+    "2026-12-17T18:00:00Z"
   ],
-  "generated_utc": "2026-12-18T08:39:47.582101Z",
+  "generated_utc": "2026-12-18T19:12:29.338898Z",
   "bounds": [
     [
       31.024999618530273,
@@ -31,13 +31,13 @@
     "#FFFFFF"
   ],
   "band_cell_counts": {
-    "90-95th": 257,
+    "90-95th": 288,
     "95-97th": 64,
-    "97-99th": 34,
+    "97-99th": 39,
     "99th+": 54
   },
-  "above_p90_cells": 409,
-  "above_p90_fraction": 0.00197,
+  "above_p90_cells": 445,
+  "above_p90_fraction": 0.00215,
   "climatology": "HRRR 2015-2026, 4,257 days",
   "climatology_years": 12,
   "aggregation": "max over the four most recent 00/06/12/18Z analyses",
