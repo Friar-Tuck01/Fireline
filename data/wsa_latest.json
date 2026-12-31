@@ -1,7 +1,7 @@
 {
   "valid_date": "2026-12-31",
-  "model_cycle_utc": "2026-12-31T06:00:00Z",
-  "generated_utc": "2026-12-31T09:45:37.474768Z",
+  "model_cycle_utc": "2026-12-31T12:00:00Z",
+  "generated_utc": "2026-12-31T21:03:41.244168Z",
   "bounds": [
     [
       31.0,
@@ -29,12 +29,12 @@
     "#6E32BE"
   ],
   "band_cell_counts": {
-    "weak upslope": 2076780,
-    "moderate upslope": 755986,
-    "strong upslope": 222771,
-    "weak lee": 2529572,
-    "moderate lee": 933578,
-    "strong lee": 267329
+    "weak upslope": 2045129,
+    "moderate upslope": 654994,
+    "strong upslope": 173261,
+    "weak lee": 2571864,
+    "moderate lee": 829457,
+    "strong lee": 218803
   },
   "resolution_m": 450,
   "hours_evaluated": 24,
